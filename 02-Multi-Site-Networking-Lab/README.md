@@ -28,8 +28,8 @@ The implementation was carried out using Cisco Packet Tracer.
 | Department | VLAN | Network | Default Gateway |
 |---|---|---|---|
 | IT | 10 | 192.168.50.0/26 | 192.168.50.1 |
-| HR | 20 | 192.168.50.64/26 | 192.168.50.1 |
-| Finance | 30 | 192.168.50.128/26 | 192.168.50.1 |
+| Finance | 20 | 192.168.50.64/26 | 192.168.50.1 |
+| HR | 30 | 192.168.50.128/26 | 192.168.50.1 |
 | Guest Wi-Fi | 40 | 192.168.50.192/26 | 192.168.50.1 |
 
 ### Branch Offices
