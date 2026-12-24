@@ -10,7 +10,7 @@ The implementation was carried out using Cisco Packet Tracer.
 
 ## Network Topology
 
-![Network Topology](topology/network-topology.png)
+![Network Topology](Topology/Network-Topology.png)
 
 ### Network Components
 
